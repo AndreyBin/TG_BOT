@@ -1,0 +1,23 @@
+[
+  {
+    "id": "098a0600-f82c-43b3-a634-bc61c151da29",
+    "ticket_id": "1cb41e64-96bc-4957-83d2-64dd78c8bf14",
+    "sender_type": "client",
+    "content_text": "рмаоропрромр",
+    "timestamp": "2026-04-26T11:12:27.841249+00:00"
+  },
+  {
+    "id": "9ceca529-8b12-466a-8c36-afe5cf3f8e18",
+    "ticket_id": "1cb41e64-96bc-4957-83d2-64dd78c8bf14",
+    "sender_type": "operator",
+    "content_text": "ввврппар",
+    "timestamp": "2026-04-26T11:12:55.771958+00:00"
+  },
+  {
+    "id": "9d00f8a8-2493-441b-a1b0-e5493bd1d425",
+    "ticket_id": "1cb41e64-96bc-4957-83d2-64dd78c8bf14",
+    "sender_type": "client",
+    "content_text": "лнпдлпд",
+    "timestamp": "2026-04-26T11:13:05.210096+00:00"
+  }
+]

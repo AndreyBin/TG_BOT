@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1cb41e64-96bc-4957-83d2-64dd78c8bf14",
+    "user_id": 983911412,
+    "operator_id": 983911412,
+    "topic": "Статус заказа",
+    "status": "waiting_operator",
+    "priority": 1,
+    "created_at": "2026-04-26T11:12:27.840730+00:00",
+    "closed_at": null
+  }
+]
